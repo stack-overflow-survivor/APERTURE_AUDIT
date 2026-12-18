@@ -1,15 +1,3 @@
----
-title: APERTURE AUDIT
-emoji: 🔍
-colorFrom: purple
-colorTo: gray
-sdk: streamlit
-sdk_version: "1.38.0"
-python_version: "3.10"
-app_file: app.py
-pinned: false
----
-
 # Aperture Audit
 
 Audits credit model decisions by cross checking exact SHAP and LIME explanations in a dashboard.
